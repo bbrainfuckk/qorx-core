@@ -38,6 +38,18 @@ qorx ask --root C:\research `
 `qorx shell` keeps the evidence kernel warm for repeated sub-millisecond
 retrieval tests. It blocks on input while idle instead of polling.
 
+## Reproduce in DataCamp
+
+[`notebooks/Qorx_Core_DataCamp_CPU.ipynb`](notebooks/Qorx_Core_DataCamp_CPU.ipynb)
+checks the Linux binaries, proof/refusal behavior, compact carrier, warm
+retrieval, sampled idle CPU, and a pinned local SmolLM2 model on DataCamp CPU.
+The observed reference run is recorded in
+[`notebooks/DATACAMP-CPU-RESULTS-2026-07-22.json`](notebooks/DATACAMP-CPU-RESULTS-2026-07-22.json).
+
+The required evaluation-binary archive is intentionally not committed: its
+current license says not to redistribute it. Upload an authorized
+`qorx-datalab-linux-x86_64.zip` beside the notebook before running it.
+
 ## Measurement boundary
 
 - Binary size covers the Qorx executables, not the local model, model weights,

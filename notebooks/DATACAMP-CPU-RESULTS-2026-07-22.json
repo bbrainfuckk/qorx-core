@@ -1,0 +1,57 @@
+{
+  "schema": "qorx.datalab.reference-run/1",
+  "observed_at": "2026-07-22",
+  "workbook": "https://www.datacamp.com/datalab/w/571f98da-1470-4eac-b375-61662fb00942/edit/Qorx_Core_DataCamp_CPU.ipynb",
+  "downloaded_workspace_export": {
+    "sha256": "c3455d094c18f4e60bfe93bde1cd49089ea586693cd215d9dea3515efb8d7e2e",
+    "published": false,
+    "reason": "The export also contains the non-redistributable evaluation binary archive."
+  },
+  "environment": {
+    "platform": "Linux-6.12.55-74.119.amzn2023.x86_64-x86_64-with-glibc2.39",
+    "python": "3.12.11",
+    "cpu_count": 16,
+    "amd_hardware": false
+  },
+  "package": {
+    "sha256": "0e35f433e320bb44bc450c7370439657c7d541b880e935dd01046a5dedd94be0",
+    "binary_bytes": {
+      "qorx": 386328,
+      "qorx-kernel": 400328
+    },
+    "combined_binary_bytes": 786656,
+    "combined_under_1_mib": true,
+    "redistributed": false
+  },
+  "runtime": {
+    "self_tests_passed": true,
+    "proof_and_refusal_passed": true,
+    "carrier_bytes_two_evidence_handles": 56,
+    "carrier_tokens_two_evidence_handles": 14,
+    "fixture_context_reduction_x": 3.714,
+    "warm_query_iterations": 10000,
+    "warm_query_p50_ns": 1180,
+    "warm_query_p95_ns": 1250,
+    "sampled_idle_seconds": 2.0,
+    "sampled_idle_cpu_seconds": 0.0
+  },
+  "local_model": {
+    "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "revision": "c369d07e8e4c5b825466d13a28b6d8800656c343",
+    "weights_bytes_approx": 269000000,
+    "status": "completed",
+    "model_cell_elapsed_ms": 75464,
+    "qorx_process_and_cpu_inference_seconds": 29.484,
+    "cited_answer_passed": true,
+    "download_seconds_measured": false
+  },
+  "historical_claims": {
+    "amd_mi300x_reproduced": false,
+    "context_reduction_13_2m_reproduced": false
+  },
+  "notes": [
+    "Warm retrieval excludes initial indexing, process startup, and model generation.",
+    "The finite idle sample is not a universal zero-CPU guarantee.",
+    "The model timing begins after the model snapshot download completes."
+  ]
+}

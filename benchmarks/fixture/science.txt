@@ -1,0 +1,2 @@
+The local evidence record reports that the sample remained stable at 20 degrees Celsius.
+The experiment log identifies instrument A17 as the source of the measurement.

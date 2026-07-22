@@ -1,0 +1,52 @@
+Qorx Core 1.0.1 local smoke benchmark
+Date: 2026-07-22 Asia/Manila
+Platform: Windows x86_64
+
+Artifacts
+qorx.exe bytes: 332800
+qorx.exe sha256: c42c2bd7b0a0836392d36262da478901eb067d57a19732ff9f5a1a9e007a41eb
+qorx-kernel.exe bytes: 308224
+qorx-kernel.exe sha256: 6df5f27d427ec059177064d7aed8808e75fec3794f18442e2895c6daf8258c13
+combined bytes: 641024
+combined under 1 MiB: true
+Windows C runtime: statically linked
+
+Corpus
+root: benchmarks/fixture
+query: local evidence source
+indexed files: 2
+indexed lines: 4
+source bytes: 332
+indexed tokens: 52
+
+Warm resolver result, 10000 iterations
+selected evidence records: 2
+carrier bytes: 56
+carrier tokens: 14
+context reduction: 3.714x
+dereferenced proof tokens: 38
+dereferenced proof reduction: 1.368x
+p50: 3900 ns
+p95: 4800 ns
+p95 under 1 ms: true
+
+Idle sample
+sample duration: 2000 ms
+kernel CPU delta: 0 ms
+sampled idle CPU zero: true
+idle mechanism: blocking stdin read
+
+Import and path-string gates
+network DLL import strings: none detected
+embedded C:\Users\Marvin path: none detected
+embedded PDB filename: none detected
+embedded private repository name: none detected
+
+Boundaries
+- This is a tiny local smoke corpus, not the AMD dataset.
+- Warm resolver latency excludes indexing, process startup, proof dereferencing,
+  and local-model generation.
+- The 13,199,246.07x historical target requires 184,789,445 indexed tokens and
+  a 14-token carrier. This new build has not yet reproduced that dataset run.
+- Zero idle CPU is a finite sampled result, not a guarantee for every machine.
+- The binaries are stripped but remain theoretically reverse-engineerable.
